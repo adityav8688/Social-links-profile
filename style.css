@@ -1,0 +1,52 @@
+body{
+    background-color: hsl(0, 0%, 8%);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+}
+.card{
+    background-color: hsl(0, 0%, 12%);
+    color: hsl(0,0%,100%);
+    text-align: center;
+    border-radius: 1rem;
+    max-width: 20rem;
+    max-height: 35rem;
+    padding: 2.5rem;
+}
+.card img{
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+}
+.links a{
+    background-color:  hsl(0, 0%, 20%);
+    color: hsl(0,0%,100%);
+    text-decoration: none;
+    width: 20rem;
+    height: 3rem;
+    margin: .8rem auto;
+    flex-direction: column;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    border-radius: .5rem;
+}
+.links a:hover{
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0,0%,0%);
+}
+.names p{
+    color: hsl(75, 94%, 57%);
+}
+.names h2{
+    margin-top: 30px;
+    margin-bottom: 6px;
+}
+.nouse{
+    margin: 30px;
+}
+
